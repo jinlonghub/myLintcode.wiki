@@ -1,4 +1,4 @@
- http://blog.miskcoo.com/2015/12/vim-plugin-youcompleteme
+参考： http://blog.miskcoo.com/2015/12/vim-plugin-youcompleteme
 
 YouCompleteMe 是一款非常强大的代码自动补全插件。
 
